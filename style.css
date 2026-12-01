@@ -218,7 +218,7 @@ h1 rt {
   overflow-wrap: anywhere;
 }
 
-.lab-name {
+.institute-name {
   display: block;
   margin-bottom: 0.4rem;
   color: #fff;
@@ -296,7 +296,7 @@ h2 {
 }
 
 .research-grid {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: clamp(1.25rem, 2vw, 1.75rem);
 }
 
@@ -438,12 +438,6 @@ h2 {
 .footer-inner {
   padding-block: 1.25rem;
   font-size: 0.9375rem;
-}
-
-@media (max-width: 74rem) {
-  .research-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 50rem) {
