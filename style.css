@@ -134,27 +134,35 @@ a:hover {
 }
 
 .intro {
-  background: linear-gradient(112deg, #f3f9f7 10%, #eff7f5 52%, #e8f4f0 100%);
+  background:
+    linear-gradient(90deg, #0b191beb, #0b191bd4 25%, #0b191b94 49%, #0b191bb8 62%, #0b191bd7 78%, #0b191bf0),
+    #172526 url("WGM%20Sensor.png") center 46% / cover no-repeat;
   border-bottom: 1px solid var(--line);
+  color: #edf5f3;
+}
+
+.intro :focus-visible {
+  outline-color: #bde9dc;
 }
 
 .intro-inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(20rem, 36.5vw, 26rem);
+  min-height: clamp(25rem, 26vw, 62svh);
   align-items: center;
   gap: clamp(1.5rem, 3.5vw, 2.25rem);
   padding-block: clamp(3rem, 6vw, 5.25rem);
 }
 
 .affiliation {
-  color: var(--accent);
+  color: #bde9dc;
   font-size: 0.9375rem;
   font-weight: 670;
 }
 
 h1 {
   margin-block: 0.55rem 1rem;
-  color: #171717;
+  color: #fff;
   font-size: clamp(2.7rem, 6.4vw, 4.875rem);
   line-height: 0.98;
   letter-spacing: -0.055em;
@@ -194,14 +202,26 @@ h1 rt {
 }
 
 .campus-address {
-  color: var(--muted);
   font: 400 0.875rem/1.5 var(--sans);
+}
+
+.campus-address a {
+  color: #bde9dc;
+}
+
+.campus-address a:hover {
+  color: #fff;
+}
+
+.contact-email {
+  margin-top: 0.4rem;
+  overflow-wrap: anywhere;
 }
 
 .lab-name {
   display: block;
   margin-bottom: 0.4rem;
-  color: var(--ink);
+  color: #fff;
   font-weight: 620;
 }
 
@@ -224,6 +244,7 @@ h1 rt {
 
 .button-primary {
   background: var(--accent);
+  border-color: #539c8d;
   color: var(--paper);
 }
 
@@ -233,13 +254,15 @@ h1 rt {
 }
 
 .button-outline {
-  border-color: #a2c4bb;
-  background: #ffffff70;
+  border-color: #9cc5bb;
+  background: #122526b3;
+  color: #edf5f3;
 }
 
 .button-outline:hover {
-  background: var(--paper);
-  border-color: var(--accent);
+  background: #263f3e;
+  border-color: #d9f5ee;
+  color: #fff;
 }
 
 .portrait {
@@ -428,8 +451,13 @@ h2 {
     width: calc(100% - 3rem);
   }
 
+  .intro {
+    background-position: center;
+  }
+
   .intro-inner {
     grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
   }
 
   .research-grid {
