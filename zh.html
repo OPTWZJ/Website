@@ -9,6 +9,7 @@
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="alternate" hreflang="zh-Hans" href="zh.html">
   <link rel="alternate" hreflang="ja" href="ja.html">
+  <script src="hero-video.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳至正文</a>
@@ -29,6 +30,7 @@
 
   <main id="main">
     <section class="intro" aria-labelledby="name">
+      <video class="intro-video" id="intro-video" preload="auto" muted loop playsinline aria-hidden="true"></video>
       <div class="container intro-inner">
         <div class="intro-copy">
           <p class="affiliation">东京科学大学研究员</p>
@@ -37,6 +39,7 @@
           <div class="intro-links">
             <a class="button button-primary" href="#publications">查看论文</a>
             <a class="button button-outline" href="https://orcid.org/0009-0004-9274-5727">ORCID 个人资料</a>
+            <a class="button button-outline" href="https://scholar.google.com/citations?user=U8kEWT8AAAAJ">Google Scholar</a>
           </div>
         </div>
         <div class="intro-profile">
@@ -48,6 +51,15 @@
             <p class="contact-email"><a href="mailto:zwang@sonic.pi.titech.ac.jp">zwang@sonic.pi.titech.ac.jp</a></p>
           </address>
           <img class="portrait" src="assets/zijian-wang.png" alt="王梓鉴的照片" width="883" height="1178">
+        </div>
+      </div>
+      <div class="container intro-controls" role="group" aria-label="首页背景" hidden>
+        <button class="intro-video-toggle" type="button" aria-controls="intro-video" aria-label="播放背景视频" data-pause-label="暂停背景视频" hidden></button>
+        <div class="intro-background-choices">
+          <button type="button" data-background="droplet" data-video="Levitated%20Droplet.mp4" aria-pressed="false" title="液滴生成">液滴生成</button>
+          <button type="button" data-background="standing-wave" data-video="Standing%20Wave.mp4" aria-pressed="false" title="驻波">驻波</button>
+          <button type="button" data-background="atomization" data-video="Atomization-trimmed.mp4" aria-pressed="false" title="超声雾化">雾化</button>
+          <button type="button" data-background="wgm" aria-pressed="false" title="WGM Sensor">WGM</button>
         </div>
       </div>
     </section>
@@ -235,19 +247,15 @@
           <ul class="timeline">
             <li>
               <span>2026年10月至今</span>
-              <div><h4>研究员</h4><p><a href="https://www.first.iir.isct.ac.jp/en/information/">东京科学大学未来产业技术研究所（FIRST）</a></p></div>
+              <div><h4>研究员</h4><p><a href="https://www.first.iir.isct.ac.jp/en/about/about-first-html/">东京科学大学未来产业技术研究所（FIRST）</a></p></div>
             </li>
             <li>
-              <span>2021–2022</span>
-              <div><h4>光学组负责人</h4><p>浙江大学航空航天学院</p></div>
-            </li>
-            <li>
-              <span>2020–2021</span>
-              <div><h4>光学设计工程师</h4><p>浙江大学航空航天学院</p></div>
+              <span>2020–2022</span>
+              <div><h4>光学工程师</h4><p>浙江大学航空航天学院</p></div>
             </li>
             <li>
               <span>2019–2020</span>
-              <div><h4>研究助理</h4><p>浙江大学</p></div>
+              <div><h4>研究助理</h4><p>浙江大学信息与电子工程学院</p></div>
             </li>
           </ul>
         </section>
@@ -293,8 +301,16 @@
             <h3 class="subheading" id="honors-title">获奖</h3>
             <ul class="timeline">
               <li>
+                <span>2025–2026</span>
+                <div><h4>Tsubame 博士生奖学金（特别奖学金）</h4><p>东京科学大学</p></div>
+              </li>
+              <li>
                 <time datetime="2025">2025</time>
                 <div><h4>学生发表鼓励奖</h4><p lang="en">29th International Conference on Optical Fiber Sensors (OFS29)</p></div>
+              </li>
+              <li>
+                <span>2014–2018</span>
+                <div><h4>新生奖学金</h4><p>浙江大学</p></div>
               </li>
             </ul>
           </section>

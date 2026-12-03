@@ -9,6 +9,7 @@
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="alternate" hreflang="zh-Hans" href="zh.html">
   <link rel="alternate" hreflang="ja" href="ja.html">
+  <script src="hero-video.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,6 +30,7 @@
 
   <main id="main">
     <section class="intro" aria-labelledby="name">
+      <video class="intro-video" id="intro-video" preload="auto" muted loop playsinline aria-hidden="true"></video>
       <div class="container intro-inner">
         <div class="intro-copy">
           <p class="affiliation">Researcher at Institute of Science Tokyo</p>
@@ -37,6 +39,7 @@
           <div class="intro-links">
             <a class="button button-primary" href="#publications">View publications</a>
             <a class="button button-outline" href="https://orcid.org/0009-0004-9274-5727">ORCID profile</a>
+            <a class="button button-outline" href="https://scholar.google.com/citations?user=U8kEWT8AAAAJ">Google Scholar</a>
           </div>
         </div>
         <div class="intro-profile">
@@ -48,6 +51,15 @@
             <p class="contact-email"><a href="mailto:zwang@sonic.pi.titech.ac.jp">zwang@sonic.pi.titech.ac.jp</a></p>
           </address>
           <img class="portrait" src="assets/zijian-wang.png" alt="Portrait of Zijian Wang" width="883" height="1178">
+        </div>
+      </div>
+      <div class="container intro-controls" role="group" aria-label="Homepage background" hidden>
+        <button class="intro-video-toggle" type="button" aria-controls="intro-video" aria-label="Play background video" data-pause-label="Pause background video" hidden></button>
+        <div class="intro-background-choices">
+          <button type="button" data-background="droplet" data-video="Levitated%20Droplet.mp4" aria-pressed="false" title="Droplet generation">Droplet generation</button>
+          <button type="button" data-background="standing-wave" data-video="Standing%20Wave.mp4" aria-pressed="false" title="Standing wave">Standing wave</button>
+          <button type="button" data-background="atomization" data-video="Atomization-trimmed.mp4" aria-pressed="false" title="Ultrasonic atomization">Atomization</button>
+          <button type="button" data-background="wgm" aria-pressed="false" title="WGM Sensor">WGM</button>
         </div>
       </div>
     </section>
@@ -235,19 +247,15 @@
           <ul class="timeline">
             <li>
               <span>Since Oct 2026</span>
-              <div><h4>Researcher</h4><p><a href="https://www.first.iir.isct.ac.jp/en/information/">FIRST, Institute of Science Tokyo</a></p></div>
+              <div><h4>Researcher</h4><p><a href="https://www.first.iir.isct.ac.jp/en/about/about-first-html/">FIRST, Institute of Science Tokyo</a></p></div>
             </li>
             <li>
-              <span>2021–2022</span>
-              <div><h4>Optics Group Lead</h4><p>School of Aeronautics and Astronautics, Zhejiang University</p></div>
-            </li>
-            <li>
-              <span>2020–2021</span>
-              <div><h4>Optical Design Engineer</h4><p>School of Aeronautics and Astronautics, Zhejiang University</p></div>
+              <span>2020–2022</span>
+              <div><h4>Optical Engineer</h4><p>School of Aeronautics and Astronautics, Zhejiang University</p></div>
             </li>
             <li>
               <span>2019–2020</span>
-              <div><h4>Research Assistant</h4><p>Zhejiang University</p></div>
+              <div><h4>Research Assistant</h4><p>College of Information Science and Electronic Engineering, Zhejiang University</p></div>
             </li>
           </ul>
         </section>
@@ -293,8 +301,16 @@
             <h3 class="subheading" id="honors-title">Honors</h3>
             <ul class="timeline">
               <li>
+                <span>2025–2026</span>
+                <div><h4>Science Tokyo Tsubame Scholarship for Doctoral Students (Special Scholarship)</h4><p>Institute of Science Tokyo</p></div>
+              </li>
+              <li>
                 <time datetime="2025">2025</time>
                 <div><h4>Student Presentation Encouragement Award</h4><p>29th International Conference on Optical Fiber Sensors (OFS29)</p></div>
+              </li>
+              <li>
+                <span>2014–2018</span>
+                <div><h4>Freshman Scholarship</h4><p>Zhejiang University</p></div>
               </li>
             </ul>
           </section>

@@ -134,11 +134,118 @@ a:hover {
 }
 
 .intro {
-  background:
-    linear-gradient(90deg, #0b191beb, #0b191bd4 25%, #0b191b94 49%, #0b191bb8 62%, #0b191bd7 78%, #0b191bf0),
-    #172526 url("WGM%20Sensor.png") center 46% / cover no-repeat;
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: #172526;
   border-bottom: 1px solid var(--line);
   color: #edf5f3;
+}
+
+.intro::before {
+  content: "";
+  position: absolute;
+  inset: -3% 0;
+  z-index: -3;
+  background: url("assets/microdroplet-background.png") center 22% / cover no-repeat;
+}
+
+.intro[data-background]:not([data-background="droplet"])::before {
+  background-image: url("WGM%20Sensor.png");
+  background-position: center 46%;
+}
+
+.intro-video {
+  position: absolute;
+  inset: -3% 0 auto;
+  z-index: -2;
+  width: 100%;
+  height: 106%;
+  object-fit: cover;
+  object-position: center 22%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.intro-video.is-ready {
+  opacity: 1;
+}
+
+.intro[data-background="standing-wave"] .intro-video {
+  object-position: center;
+}
+
+.intro[data-background="atomization"] .intro-video {
+  object-position: center 65%;
+}
+
+.intro::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #0b191be8, #0b191ba3 40%, #0b191b65 52%, #0b191baa 68%, #0b191bc9);
+}
+
+.intro-controls:not([hidden]),
+.intro-background-choices {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.intro-controls {
+  justify-content: flex-end;
+  margin-block-start: -2rem;
+  padding-block-end: 0.875rem;
+}
+
+.intro-controls button {
+  min-height: 2.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #9cc5bb;
+  border-radius: 0.25rem;
+  background: #122526eb;
+  color: #edf5f3;
+  font: 550 0.875rem/1.4 var(--sans);
+  cursor: pointer;
+}
+
+.intro-controls button:hover {
+  background: #263f3e;
+  color: #fff;
+}
+
+.intro-controls button[aria-pressed="true"] {
+  border-color: #d4f2e8;
+  background: #d4f2e8;
+  color: #122526;
+}
+
+.intro-video-toggle {
+  flex: none;
+  min-width: 2.75rem;
+}
+
+.intro-background-choices {
+  min-width: 0;
+}
+
+.intro-video-toggle::before {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  margin-inline: auto;
+  border-block: 0.4rem solid transparent;
+  border-inline-start: 0.65rem solid currentColor;
+}
+
+.intro-video-toggle[data-playing]::before {
+  width: 0.65rem;
+  height: 0.8rem;
+  border: 0;
+  border-inline: 0.22rem solid currentColor;
 }
 
 .intro :focus-visible {
@@ -445,13 +552,18 @@ h2 {
     width: calc(100% - 3rem);
   }
 
-  .intro {
-    background-position: center;
-  }
-
   .intro-inner {
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
+  }
+
+  .intro::after {
+    background: linear-gradient(180deg, #0b191be3, #0b191bad 50%, #0b191be3);
+  }
+
+  .intro-controls,
+  .intro-background-choices {
+    justify-content: center;
   }
 
   .research-grid {
@@ -489,6 +601,16 @@ h2 {
 }
 
 @media (max-width: 29rem) {
+  .intro-background-choices {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .intro-background-choices button {
+    padding-inline: 0.4rem;
+  }
+
   .header-inner {
     flex-direction: column;
     align-items: flex-start;
