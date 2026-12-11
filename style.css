@@ -163,7 +163,7 @@ a:hover {
   height: 106%;
   object-fit: cover;
   object-position: center 22%;
-  filter: brightness(1.58) contrast(1.12);
+  filter: brightness(1.78) contrast(1.12);
   opacity: 0;
   pointer-events: none;
 }
@@ -200,6 +200,21 @@ a:hover {
     #0b191b12 54%,
     #0b191b92 58%,
     #0b191b94
+  );
+}
+
+.intro:where([data-background="droplet"], [data-background="atomization"]):has(> .intro-video.is-ready)::after {
+  background: linear-gradient(
+    90deg,
+    #0b191bb8,
+    #0b191b87 23%,
+    #0b191b4d 39%,
+    #0b191b30 47%,
+    #0b191b38 53%,
+    #0b191b53 59%,
+    #0b191b72 66%,
+    #0b191b8a 76%,
+    #0b191b94 90%
   );
 }
 
