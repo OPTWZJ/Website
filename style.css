@@ -163,6 +163,7 @@ a:hover {
   height: 106%;
   object-fit: cover;
   object-position: center 22%;
+  filter: brightness(1.58) contrast(1.12);
   opacity: 0;
   pointer-events: none;
 }
@@ -173,10 +174,12 @@ a:hover {
 
 .intro[data-background="standing-wave"] .intro-video {
   object-position: center;
+  filter: brightness(1.55) contrast(0.94);
 }
 
 .intro[data-background="atomization"] .intro-video {
   object-position: center 65%;
+  filter: brightness(1.06) contrast(1.1);
 }
 
 .intro::after {
@@ -185,6 +188,23 @@ a:hover {
   inset: 0;
   z-index: -1;
   background: linear-gradient(90deg, #0b191be8, #0b191ba3 40%, #0b191b65 52%, #0b191baa 68%, #0b191bc9);
+}
+
+.intro:has(> .intro-video.is-ready)::after {
+  background: linear-gradient(
+    90deg,
+    #0b191bb8,
+    #0b191b87 23%,
+    #0b191b51 41%,
+    #0b191b12 47%,
+    #0b191b12 54%,
+    #0b191b92 58%,
+    #0b191b94
+  );
+}
+
+.intro:has(> .intro-video.is-ready) :is(.affiliation, h1, .research-focus, .campus-address) {
+  text-shadow: 0 1px 3px #071315, 0 0 8px #071315b3;
 }
 
 .intro-controls:not([hidden]),
@@ -559,6 +579,10 @@ h2 {
 
   .intro::after {
     background: linear-gradient(180deg, #0b191be3, #0b191bad 50%, #0b191be3);
+  }
+
+  .intro:has(> .intro-video.is-ready)::after {
+    background: linear-gradient(180deg, #0b191ba8, #0b191b62 44%, #0b191b62 54%, #0b191bad);
   }
 
   .intro-controls,
